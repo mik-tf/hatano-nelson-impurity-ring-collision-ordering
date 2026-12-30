@@ -1,0 +1,8 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+=============================================
+[PASS] Boundary 1: Minimal lattices N=3..6, g=0 simplicity, and b in [1e-4, 100] verified.
+[PASS] Boundary 2: Extreme regimes b in {1e-4, 1e-3, 10, 100} for N=7..16 (0 violations).
+[PASS] Boundary 3: All 75 exact tie-breaker pairs (j_-, j_+) for odd N=5..21 satisfy H_{j_-} < H_{j_+} (N=7, j=1, b=10 witness u^* = +0.1242125686).
+[PASS] Boundary 4: Numerical eigenvalue double-root coalescence matches cosh(Ng) = H_j within 1e-6 tolerance.
+[PASS] Boundary 5: b=1 degeneracy and b != 1 (b=0.99, 1.01) four-branch separation verified.
+BOUNDARY SCAN: PASS (0 failures across all theorem/lemma boundary regimes)

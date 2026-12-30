@@ -1,0 +1,30 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+⚠ [3991/4115] Replayed HatanoNelsonOrdering.Defs
+warning: HatanoNelsonOrdering/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HatanoNelsonOrdering/Defs.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HatanoNelsonOrdering/Defs.lean:2:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [3992/4115] Ran HatanoNelsonOrdering.Defs:irArts
+warning: HatanoNelsonOrdering/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HatanoNelsonOrdering/Defs.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4592/4596] Built HatanoNelsonOrdering.LobeOrder (18s)
+warning: HatanoNelsonOrdering/LobeOrder.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4593/4596] Ran HatanoNelsonOrdering.LobeOrder:irArts
+warning: HatanoNelsonOrdering/LobeOrder.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4594/4596] Built HatanoNelsonOrdering (2.5s)
+Build completed successfully (4596 jobs).
+'HatanoNelsonOrdering.lobe_cos_rewrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.lobe_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.strict_secant_pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.strict_secant_tie_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.strict_lobe_ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.j_first_and_last_extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.mod4_exact_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HatanoNelsonOrdering.mod4_b1_degeneracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- leanchecker HatanoNelsonOrdering.Defs ---
+PASS leanchecker HatanoNelsonOrdering.Defs exit=0
+--- leanchecker HatanoNelsonOrdering.LobeOrder ---
+PASS leanchecker HatanoNelsonOrdering.LobeOrder exit=0
+--- leanchecker HatanoNelsonOrdering.ExtremalAndMod4 ---
+PASS leanchecker HatanoNelsonOrdering.ExtremalAndMod4 exit=0

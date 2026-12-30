@@ -1,0 +1,10 @@
+import HatanoNelsonOrdering
+
+#print axioms HatanoNelsonOrdering.lobe_cos_rewrite
+#print axioms HatanoNelsonOrdering.lobe_denom_pos
+#print axioms HatanoNelsonOrdering.strict_secant_pair_order
+#print axioms HatanoNelsonOrdering.strict_secant_tie_order
+#print axioms HatanoNelsonOrdering.strict_lobe_ordering
+#print axioms HatanoNelsonOrdering.j_first_and_last_extremal
+#print axioms HatanoNelsonOrdering.mod4_exact_dist
+#print axioms HatanoNelsonOrdering.mod4_b1_degeneracy

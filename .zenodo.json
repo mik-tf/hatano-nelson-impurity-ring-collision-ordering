@@ -1,0 +1,31 @@
+{
+  "title": "Strict Global Ordering of All Real-to-Complex Collisions and Sharp Inverse-Square Asymptotics in the Hatano-Nelson Impurity Ring",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/hatano-nelson-impurity-ring-collision-ordering",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Consider the N-site periodic non-Hermitian Hatano-Nelson matrix H_N(g, v) with nonreciprocal hoppings exp(g) forward and exp(-g) backward (g &gt;= 0) and a single real onsite impurity v = 2b &gt; 0. Reducing the characteristic polynomial to 2 T_N(lambda/2) - 2b U_{N-1}(lambda/2) - 2 cosh(Ng) and combining Hermitian rank-one interlacing at g = 0 with Rolle's theorem, we prove that away from the M = floor((N-1)/2) positive lobe maxima H_j(b, N) &gt; 1, the real eigenvalue count equals N - 2 #{j : H_j(b, N) &lt; cosh(Ng)}, with 1 (odd N) or 2 (even N) persistent real eigenvalues above all collisions. Using a symmetric lobe coordinate, we prove that for every N &gt;= 3 and every v &gt; 0, the maxima H_j(b, N) are strictly increasing when ordered by increasing |D_j|, where D_j = 2 pi j - (N+1) pi / 2, breaking exact ties by placing D_{j_-} &lt; 0 strictly before D_{j_+} &gt; 0. Simultaneous complex-pair births never occur, and the first and last transitions lie at floor((N+2)/4) and M (odd N) or 1 (even N). We also establish the sharp inverse-square finite-size law with O_b(N^{-4}) remainder and exact leading mod-4 coefficient pairing at v = 2. The global ordering, extremal index, and mod-4 distance theorems are proved with zero sorry placeholders in Lean 4 on Mathlib, and 28 concrete rational cases are certified by a zero-libm integer/rational C99 Sturm checker.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Hatano-Nelson model",
+    "non-Hermitian impurity",
+    "Chebyshev secular equation",
+    "real-to-complex transition",
+    "lobe ordering",
+    "finite-size asymptotics"
+  ],
+  "language": "eng"
+}

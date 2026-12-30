@@ -1,0 +1,20 @@
+[PASS] 1. Symbolic determinant identity verified for all N = 3..10 (SymPy exact 0).
+[PASS] 2. Direct matrix real-eigenvalue count matches Theorem 1 across 304 probes (0 mismatches).
+[PASS] 3. Strict global ordering verified for all N = 3..40, b in {0.01, 0.5, 1.0, 5.0} (152 cases, 1368 adjacent pairs, 0 violations; smallest gap 4.4058e-9 at N=38, b=0.01, lobes 10->9).
+  Asymptotic check v=1.0 (b=0.5, alpha=0.46364761):
+    N=400 (mod4=0): obs_c2=0.048068693, pred_c2=0.048068553, N^4*rem=+0.0223174
+    N=401 (mod4=1): obs_c2=0.925514637, pred_c2=0.925500067, N^4*rem=+2.3428574
+    N=402 (mod4=2): obs_c2=1.603588925, pred_c2=1.603571478, N^4*rem=+2.8196286
+    N=403 (mod4=3): obs_c2=0.274092705, pred_c2=0.274092357, N^4*rem=+0.0566256
+  Asymptotic check v=2.0 (b=1.0, alpha=0.78539816):
+    N=400 (mod4=0): obs_c2=0.218090968, pred_c2=0.218089506, N^4*rem=+0.2339281
+    N=401 (mod4=1): obs_c2=1.962845806, pred_c2=1.962805556, N^4*rem=+6.4721983
+    N=402 (mod4=2): obs_c2=1.962816987, pred_c2=1.962805556, N^4*rem=+1.8472836
+    N=403 (mod4=3): obs_c2=0.218089892, pred_c2=0.218089506, N^4*rem=+0.0626389
+  Asymptotic check v=3.0 (b=1.5, alpha=0.98279372):
+    N=400 (mod4=0): obs_c2=0.401835295, pred_c2=0.401831826, N^4*rem=+0.5550106
+    N=401 (mod4=1): obs_c2=2.712884354, pred_c2=2.712825992, N^4*rem=+9.3847376
+    N=402 (mod4=2): obs_c2=1.938858902, pred_c2=1.938848930, N^4*rem=+1.6115317
+    N=403 (mod4=3): obs_c2=0.143839920, pred_c2=0.143839472, N^4*rem=+0.0726596
+[PASS] 4. Sharp N^{-2} law, O_b(N^{-4}) remainder, and exact v=2 mod-4 degeneracy verified.
+VERIFY_PY: ALL CHECKS PASSED
