@@ -2,7 +2,7 @@
 title: "Strict Global Ordering of All Real-to-Complex Collisions and Sharp Inverse-Square Asymptotics in the Hatano-Nelson Impurity Ring"
 author: "Michaël Perreault"
 description: "We prove the strict global ordering of all real-to-complex eigenvalue collisions for every lattice size and positive impurity strength in the periodic Hatano-Nelson impurity ring, ruling out simultaneous complex-pair births and establishing an exact inverse-square finite-size law with mod-4 pairing at impurity strength two."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q12; 47B36; 15A18.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840107](https://doi.org/10.5281/zenodo.25840107). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -467,7 +467,7 @@ Two scope boundaries apply to these results. First, all theorems assume a single
 
 # Code and data {#sec.code}
 
-Repository archive. The code and data are archived at https://github.com/mik-tf/hatano-nelson-impurity-ring-collision-ordering; the archived DOI is added in version 1.0.1.
+Repository archive. The code and data are archived at https://github.com/mik-tf/hatano-nelson-impurity-ring-collision-ordering (DOI: 10.5281/zenodo.25840107).
 
 The Lean 4 formalization (`lean/`), C99 certifier (`code/certify_hatano_nelson.c`), Python scripts (`code/verify.py`, `code/boundary_scan.py`, `code/make_figures.py`), and logs (`results/`) accompany this paper under strict non-FMA flags:
 ```bash

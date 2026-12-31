@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25840107](https://doi.org/10.5281/zenodo.25840107))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840107.svg)](https://doi.org/10.5281/zenodo.25840107)
 
 This research paper proves the strict global ordering of all real-to-complex eigenvalue collisions in the periodic non-Hermitian Hatano-Nelson ring with a single real onsite impurity for every lattice size `N >= 3` and every positive impurity strength `v = 2b > 0`, ruling out simultaneous complex-pair births and establishing an exact `N^{-2}` finite-size remainder law with `O_b(N^{-4})` error and pairwise mod-4 collapse at `v = 2`.
 
@@ -40,7 +42,7 @@ The Lean 4 proof library (`lean/HatanoNelsonOrdering/`) builds cleanly (`0 sorry
 
 ## Cite as
 
-Michaël Perreault, *Strict Global Ordering of All Real-to-Complex Collisions and Sharp Inverse-Square Asymptotics in the Hatano-Nelson Impurity Ring*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Strict Global Ordering of All Real-to-Complex Collisions and Sharp Inverse-Square Asymptotics in the Hatano-Nelson Impurity Ring*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
